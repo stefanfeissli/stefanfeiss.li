@@ -13,10 +13,10 @@ body{background:#fff;color:#111;font:17px/1.6 Inter,system-ui,sans-serif;color-s
 main{max-width:640px;margin:auto;padding:clamp(40px,10vw,112px) 20px 96px}
 h1{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,7vw,48px);line-height:1.1;font-weight:400;letter-spacing:-.025em;margin:0 0 16px}
 h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;font-weight:400;letter-spacing:-.02em;margin:64px 0 16px}h3{font-size:17px;font-weight:500}
-p{text-wrap:pretty}p,li span{color:#555}.x li+li{margin-top:24px}li span{display:block}a{color:#111;text-underline-offset:4px;font-weight:500}a:hover{text-decoration-thickness:2px}
+p,li span{color:#555;text-wrap:pretty}.x li+li{margin-top:24px}li span{display:block}a{color:#111;text-underline-offset:4px;font-weight:500}a:hover{text-decoration-thickness:2px}
 p.l{font-size:1.15em;color:#111;margin-bottom:16px}.s{margin-top:16px}.s b{font:600 1.08em/1 Fraunces,Georgia,serif;letter-spacing:-.01em;color:#111}.d{list-style:disc;padding-left:20px;margin:12px 0 16px;color:#555}.d li+li{margin-top:4px}small{font-size:15px;font-weight:400;color:#666;margin-left:6px}
 .ph{float:right;width:128px;height:128px;object-fit:cover;margin:6px 0 10px 18px}
-.n{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;clear:both}.n dt{font:400 clamp(22px,6.6vw,40px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.02em;color:#111}.n dd{font-size:15px;line-height:1.4;color:#555;margin-top:6px}.nn{font-size:15px;margin-top:16px}.y{font-size:15px;color:#666;margin-bottom:2px}
+header{display:flow-root}.l span{white-space:nowrap}.n{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;clear:both}.n dt{font:400 clamp(22px,6.6vw,40px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.02em;color:#111}.n dd{font-size:15px;line-height:1.4;color:#555;margin-top:6px}.nn{font-size:15px;margin-top:16px}.y{font-size:15px;color:#666;margin-bottom:2px}
 .end h2{font-size:clamp(30px,6vw,40px);line-height:1.1}
 @media(min-width:960px){
 main{max-width:1120px;padding:68px 40px 120px}
@@ -33,18 +33,17 @@ section>div{max-width:680px}
 </style></head><body><main>
 <header>
 <h1>I’ve spent 22 years making the decisions you’re facing.</h1>
-<p class="l">What to build. When to rebuild. Where to invest. What to leave alone.</p>
+<p class="l"><span>What to build.</span> <span>When to rebuild.</span> <span>Where to invest.</span> <span>What to leave alone.</span></p>
 <p>I help founders, CEOs and investors decide where to spend their next engineering dollar. I review the product, read the code and talk to the people building it.</p>
 <p class="s"><img class="ph" src="/portrait.jpg" width="200" height="200" alt="Portrait of Stefan Feissli">I’m <b>Stefan Feissli</b>. As CTO of Amberdata, I led technology, data and security through the company’s acquisition by Kaiko.</p>
 </header>
-<dl class="n"><div><dt>10x</dt><dd>growth in data</dd></div><div><dt>$1.8M</dt><dd>saved a year</dd></div><div><dt>99.99%</dt><dd>uptime</dd></div></dl>
-<p class="nn">Results at Amberdata while I was CTO. The savings are on infrastructure, about $150,000 a month.</p>
+<dl class="n"><div><dt>50%</dt><dd>fewer engineers, with much shorter lead times</dd></div><div><dt>10x</dt><dd>growth in data</dd></div><div><dt>99.99%</dt><dd>uptime</dd></div></dl>
+<p class="nn">Results at Amberdata while I was CTO.</p>
 <section>
 <h2>What experience gets you</h2>
 <div>
-<p>I spot problems quickly and tie them to the business outcome you want.</p>
-<p class="s">A system bottleneck might look like a job for the engineers, until you see that it’s why customers leave or why your costs grow faster than your revenue. Long lead times might look like a slow team, when the work is mostly waiting for a decision, a review or a release.</p>
-<p class="s">I’ve dealt with both, so I know where to look first and which fix will make a difference to the business.</p>
+<p>I spot problems quickly, from system bottlenecks to long lead times, and tie them to the business outcome you want.</p>
+<p class="s">At Amberdata, I cut the engineering team in half and we still delivered much faster. Better processes, better architecture and AI tooling made the difference.</p>
 </div>
 </section>
 <section>
@@ -73,7 +72,7 @@ section>div{max-width:680px}
 <h2>Experience</h2>
 <div>
 <ul class="x">
-<li><p class="y">Amberdata · CTO, 2022 to 2026</p><h3>Keeping costs down as data volumes grew</h3><span>We rebuilt the platform as data volumes grew 10x and achieved 99.99% uptime. Moving from Kafka to Redpanda cut infrastructure costs by about $150,000 a month. I also led SOC 2 Type II and used AI to deliver more with half the engineers.</span></li>
+<li><p class="y">Amberdata · CTO, 2022 to 2026</p><h3>Delivering faster with half the engineers</h3><span>I cut the engineering team in half, and we still shortened lead times significantly. Better processes, better architecture, domain-driven design and AI tooling made the difference. Data volumes grew 10x, uptime reached 99.99% and infrastructure costs fell by about $150,000 a month. I also led SOC 2 Type II.</span></li>
 <li><p class="y">Voyager · VP of Engineering, 2021 to 2022</p><h3>Shipping changes in under an hour</h3><span>As our customer base grew from 300,000 to 3.5 million, I grew engineering from 10 to over 150 people. We went from months-long release freezes to shipping changes in under an hour.</span></li>
 <li><p class="y">Simba · Founding CTO, 2019 to 2021</p><h3>Launching a financial product for immigrants in the US</h3><span>We took Simba from an idea to launch and raised a $2.5 million seed round.</span></li>
 <li><p class="y">Huge · VP of Engineering, 2013 to 2018</p><h3>Building Marcus for Goldman Sachs</h3><span>I led the 40-person team that built marcus.com. The platform went on to originate more than $4 billion in consumer loans.</span></li>
