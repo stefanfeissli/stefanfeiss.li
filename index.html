@@ -13,67 +13,84 @@ body{background:#fff;color:#111;font:17px/1.6 Inter,system-ui,sans-serif;color-s
 main{max-width:640px;margin:auto;padding:clamp(40px,10vw,112px) 20px 96px}
 h1{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,7vw,48px);line-height:1.1;font-weight:400;letter-spacing:-.025em;margin:0 0 16px}
 h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;font-weight:400;letter-spacing:-.02em;margin:64px 0 16px}h3{font-size:17px;font-weight:500}
-p,li span{color:#555}.x li+li{margin-top:24px}li span{display:block}a{color:#111;text-underline-offset:4px;font-weight:500}a:hover{text-decoration-thickness:2px}
-.s{margin-top:16px}.s b{font:600 1.08em/1 Fraunces,Georgia,serif;letter-spacing:-.01em;color:#111}.d{list-style:disc;padding-left:20px;margin:12px 0 16px;color:#555}.d li+li{margin-top:4px}small{font-size:15px;font-weight:400;color:#666;margin-left:6px}
+p{text-wrap:pretty}p,li span{color:#555}.x li+li{margin-top:24px}li span{display:block}a{color:#111;text-underline-offset:4px;font-weight:500}a:hover{text-decoration-thickness:2px}
+p.l{font-size:1.15em;color:#111;margin-bottom:16px}.s{margin-top:16px}.s b{font:600 1.08em/1 Fraunces,Georgia,serif;letter-spacing:-.01em;color:#111}.d{list-style:disc;padding-left:20px;margin:12px 0 16px;color:#555}.d li+li{margin-top:4px}small{font-size:15px;font-weight:400;color:#666;margin-left:6px}
 .ph{float:right;width:128px;height:128px;object-fit:cover;margin:6px 0 10px 18px}
+.n{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;clear:both}.n dt{font:400 clamp(22px,6.6vw,40px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.02em;color:#111}.n dd{font-size:15px;line-height:1.4;color:#555;margin-top:6px}.nn{font-size:15px;margin-top:16px}.y{font-size:15px;color:#666;margin-bottom:2px}
+.end h2{font-size:clamp(30px,6vw,40px);line-height:1.1}
 @media(min-width:960px){
 main{max-width:1120px;padding:68px 40px 120px}
 h1{font-size:clamp(56px,5.6vw,68px);line-height:1.06;margin-bottom:28px}
-header p{font-size:20px;max-width:min(780px,calc(100% - 240px));text-wrap:pretty}
+header p.l{font-size:24px}header p{font-size:20px;max-width:min(780px,calc(100% - 240px));text-wrap:pretty}
 header{position:relative}.ph{float:none;position:absolute;right:0;bottom:0;width:200px;height:200px;margin:0}
 section{display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:60px;border-top:1px solid #e6e6e6;margin-top:72px;padding-top:32px}
 section+section{margin-top:56px}
 section h2{margin:-5px 0 0;font-size:28px}
 section>div{max-width:680px}
+.n{margin-top:64px;gap:40px;border-top:1px solid #e6e6e6;padding-top:32px}.n dt{font-size:56px}.n dd{font-size:17px}
+.end{display:block}.end h2{font-size:48px;margin:0 0 20px}
 }
 </style></head><body><main>
 <header>
-<h1>Is your technology delivering what your business needs?</h1>
-<p>I help founders, CEOs and investors assess product, engineering and security. I tell you what’s working, where you’re exposed and what to fix first.</p>
-<p class="s"><img class="ph" src="/portrait.jpg" width="200" height="200" alt="Portrait of Stefan Feissli">I’m <b>Stefan Feissli</b>, former CTO of Amberdata, where I led technology, data and security through its acquisition by Kaiko. I’ve spent 22 years building and scaling financial technology and data platforms.</p>
+<h1>I’ve spent 22 years making the decisions you’re facing.</h1>
+<p class="l">What to build. When to rebuild. Where to invest. What to leave alone.</p>
+<p>I help founders, CEOs and investors decide where to spend their next engineering dollar. I review the product, read the code and talk to the people building it.</p>
+<p class="s"><img class="ph" src="/portrait.jpg" width="200" height="200" alt="Portrait of Stefan Feissli">I’m <b>Stefan Feissli</b>. As CTO of Amberdata, I led technology, data and security through the company’s acquisition by Kaiko.</p>
 </header>
+<dl class="n"><div><dt>10x</dt><dd>growth in data</dd></div><div><dt>$1.8M</dt><dd>saved a year</dd></div><div><dt>99.99%</dt><dd>uptime</dd></div></dl>
+<p class="nn">Results at Amberdata while I was CTO. The savings are on infrastructure, about $150,000 a month.</p>
+<section>
+<h2>What experience gets you</h2>
+<div>
+<p>I spot problems quickly and tie them to the business outcome you want.</p>
+<p class="s">A system bottleneck might look like a job for the engineers, until you see that it’s why customers leave or why your costs grow faster than your revenue. Long lead times might look like a slow team, when the work is mostly waiting for a decision, a review or a release.</p>
+<p class="s">I’ve dealt with both, so I know where to look first and which fix will make a difference to the business.</p>
+</div>
+</section>
 <section>
 <h2>Questions I answer</h2>
 <div>
 <ul class="x">
-<li><h3>Are we building the right product?</h3><span>I compare what customers need and use with what your team plans to build and how you measure success.</span></li>
-<li><h3>Why is engineering slow and expensive?</h3><span>I trace changes from idea to release to find delays, rework and avoidable costs in your team and infrastructure.</span></li>
-<li><h3>Is what we built secure and ready to scale?</h3><span>I review architecture, access controls, customer data protection, testing and SOC 2 readiness. I identify what’s likely to break as demand grows.</span></li>
-<li><h3>Are we getting the most out of AI?</h3><span>I assess where AI saves time, what the tools cost and how your team checks the quality and security of AI-generated code.</span></li>
-<li><h3>Should we buy or invest in this company?</h3><span>I do the technical due diligence. I review the product, code and security, identify dependencies on key people and estimate what it would cost to address the risks.</span></li>
+<li><h3>Are we building the right product?</h3><span>I compare the roadmap with what customers actually use, what they ask for and why they leave. Then we look at what deserves another month of engineering time.</span></li>
+<li><h3>Why are we hiring more engineers and shipping less?</h3><span>I follow a recent release from idea to production to see where handoffs, changing priorities or technical constraints slow the team down.</span></li>
+<li><h3>Do we really need to rebuild everything?</h3><span>I compare the cost and risk of a rewrite with replacing the most troublesome parts in stages, including what the team would have to put on hold.</span></li>
+<li><h3>Is our technology secure and ready to scale?</h3><span>I review access to customer data, recovery plans and how the system handles peak demand. I flag the risks that need attention before growth makes them harder to fix.</span></li>
+<li><h3>Is AI making us faster or just producing more code?</h3><span>I look at time to release, review effort, defects and tool costs to see where AI saves time and where it shifts work to someone else.</span></li>
+<li><h3>What are we actually buying?</h3><span>For investors and acquirers, I conduct technical due diligence on the product, code, security and team. I identify dependencies on key people and estimate the cost of addressing material risks.</span></li>
 </ul>
 </div>
 </section>
 <section>
-<h2>How it works</h2>
+<h2>How I work</h2>
 <div>
-<p>We agree on one question, a scope and a fixed price. I work directly with your team, read the code, review the systems and challenge the assumptions behind key decisions.</p>
-</div>
-</section>
-<section>
-<h2>What you get</h2>
-<div>
-<p>You get a short, independent written assessment covering:</p>
-<ul class="d"><li>What’s working and where the gaps are</li><li>Risks ranked by severity and business impact</li><li>Recommended fixes and the estimated effort for each</li><li>A prioritized action plan</li></ul>
-<p>I walk you through the findings so we can discuss trade-offs and decide what to tackle first. I can also help with implementation or provide ongoing advice.</p>
+<h3>We agree on one question, a scope and a fixed price.</h3>
+<p>I do the assessment myself. I speak with your team, review the systems and test the assumptions behind the decision.</p>
+<p class="s">You get a short written report ranking risks by severity and business impact, with estimated effort for each fix. We walk through what I’d do first, what can wait and what I’d leave alone.</p>
+<p class="s">I can also help your team put the plan into practice.</p>
 </div>
 </section>
 <section>
 <h2>Experience</h2>
 <div>
 <ul class="x">
-<li><h3>Amberdata <small>CTO, 2022 to 2026</small></h3><span>Ran technology, data and security for a crypto data company through its sale. Rebuilt a 2.5 PB data platform that took in up to 400 MB a second. Data grew 10x while uptime reached 99.99% and infrastructure costs fell by about $150K a month. Led SOC 2 Type II, and used AI to deliver more with half the engineers.</span></li>
-<li><h3>Voyager <small>VP of Engineering, 2021 to 2022</small></h3><span>Grew engineering from 10 to more than 150 people as customers went from 300,000 to 3.5 million. Replaced release freezes that lasted months with changes that shipped in under an hour.</span></li>
-<li><h3>Simba <small>Founding CTO, 2019 to 2021</small></h3><span>Took a fintech for US immigrants from nothing to launch, and raised a $2.5M seed round.</span></li>
-<li><h3>Huge <small>VP of Engineering, 2013 to 2018</small></h3><span>Led the team of 40 that built marcus.com for Goldman Sachs, which went on to originate more than $4B in consumer loans.</span></li>
-<li><h3>Petra <small>Founder, present</small></h3><span>Building the infrastructure for pet identity and verified records. A network that enables pet owners, veterinarians and institutions to securely share and verify information across borders. International pet travel is the first application.</span></li>
+<li><p class="y">Amberdata · CTO, 2022 to 2026</p><h3>Keeping costs down as data volumes grew</h3><span>We rebuilt the platform as data volumes grew 10x and achieved 99.99% uptime. Moving from Kafka to Redpanda cut infrastructure costs by about $150,000 a month. I also led SOC 2 Type II and used AI to deliver more with half the engineers.</span></li>
+<li><p class="y">Voyager · VP of Engineering, 2021 to 2022</p><h3>Shipping changes in under an hour</h3><span>As our customer base grew from 300,000 to 3.5 million, I grew engineering from 10 to over 150 people. We went from months-long release freezes to shipping changes in under an hour.</span></li>
+<li><p class="y">Simba · Founding CTO, 2019 to 2021</p><h3>Launching a financial product for immigrants in the US</h3><span>We took Simba from an idea to launch and raised a $2.5 million seed round.</span></li>
+<li><p class="y">Huge · VP of Engineering, 2013 to 2018</p><h3>Building Marcus for Goldman Sachs</h3><span>I led the 40-person team that built marcus.com. The platform went on to originate more than $4 billion in consumer loans.</span></li>
 </ul>
 </div>
 </section>
 <section>
-<h2>Let’s talk</h2>
+<h2>What I’m building today</h2>
 <div>
-<p>Want a second opinion on your product, your engineering team or a company you’re looking to buy or invest in? Tell me what you’re trying to decide.</p>
+<p>I traveled internationally with my dog, Bhaloo, for years. One question stayed with me. How can a vet in one country verify a pet’s identity and medical records from another?</p>
+<p class="s">At Petra, I’m building a way for pet owners, veterinarians and institutions to securely share and verify those records across borders. We’re starting with international pet travel.</p>
+</div>
+</section>
+<section class="end">
+<h2>Tell me what you’re trying to decide.</h2>
+<div>
+<p>A few sentences are enough. Tell me what’s happening and what concerns you. I’ll let you know whether I can help and how I’d approach it.</p>
 <p class="s"><a href="mailto:s@stefanfeiss.li">s@stefanfeiss.li</a> · <a href="https://www.linkedin.com/in/stefanfeissli">LinkedIn</a></p>
 </div>
 </section>
